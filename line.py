@@ -23,4 +23,7 @@ def pred_line(team_name, location):
 
     return lines
 
-pred_line('san antonio', 'Away')
+
+if __name__ == '__main__':
+    # Example: projected points for each San Antonio player in an away game
+    print(pred_line('san antonio', 'Away'))
